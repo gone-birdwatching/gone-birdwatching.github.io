@@ -35,10 +35,11 @@ Next year, I'm hoping to practice more photography and hopefully get some close-
 
 On our walk back, we saw and heard some a flock of reed buntings. This sparrow-like bird was a first for me! The males are easiest to identify with their black bibs, but when seen closely, the females are also distinctive, with an array of brown streaks across their feathers.
 
-<figure>
-  <img src="{{ site.baseurl }}/images/2026-12-20-loch-leven-in-the-frost/reed-bunting.jpg" alt="Pheasant">
-  <figcaption><a href="https://www.inaturalist.org/observations/242302028">Male reed bunting.</a>  
-  [Image credits: Ivan Smorkalov, CC BY-NC via iNaturalist]</figcaption>
-</figure>
+{% include image-row.html 
+     images="/images/2026-12-20-loch-leven-in-the-frost/reed-bunting.jpg, /images/2026-12-20-loch-leven-in-the-frost/reed-bunting2.jpg" 
+     captions='<a href="https://www.inaturalist.org/observations/242302028">Male</a> by Ivan Smorkalov, <a href="https://www.inaturalist.org/observations/72535416">and female!</a> by @
+     albissers_grund.'
+     alt="Male and female reed buntings." 
+%}
 
 Next year, I'll definitely continue making birding a part of my routine. Taking a moment to stop and listen, notice the world around, and maybe even plan a birdwatching trip!
