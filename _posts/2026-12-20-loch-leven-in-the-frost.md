@@ -37,7 +37,7 @@ On our walk back, we saw and heard some a flock of reed buntings. This bird look
 
 {% include image-row.html 
      images="/images/2026-12-20-loch-leven-in-the-frost/reed-bunting.jpg, /images/2026-12-20-loch-leven-in-the-frost/reed-bunting2.jpg" 
-     captions='<a href="https://www.inaturalist.org/observations/242302028">Male</a> by Ivan Smorkalov, <a href="https://www.inaturalist.org/observations/72535416">and female!</a> by @albissers_grund.'
+     captions='<a href="https://www.inaturalist.org/observations/242302028">Male reed bunting</a> by Ivan Smorkalov, <a href="https://www.inaturalist.org/observations/72535416">and female!</a> by @albissers_grund.'
      alt="Male and female reed buntings." 
 %}
 
