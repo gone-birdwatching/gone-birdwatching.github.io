@@ -19,5 +19,15 @@ On the birding front, we were a little unlucky, as the cold snap had pushed many
 
 <figure>
   <img src="{{ site.baseurl }}/images/2026-12-20-loch-leven-in-the-frost/pheasant2.jpg" alt="Pheasant">
-  <figcaption><a href="https://www.inaturalist.org/observations/408305525">Common pheasant</a>  by the water. Look at all the beautiful patterns on its feathers! [Image credits: By John L. Richards, CC BY-NC via iNaturalist]</figcaption>
+  <figcaption><a href="https://www.inaturalist.org/observations/408305525">Common pheasant</a>  by the water. Look at all the beautiful patterns on its feathers! 
+  [Image credits: John L. Richards, CC BY-NC via iNaturalist]</figcaption>
 </figure>
+
+Next year, I'm hoping to get my photography up to scratch and get some more close-up bird photos! Every time I see a picture like the one above, I appreciate the patience and effort it takes. It seems getting a picture of a pheasant through the snow will hopefully be easier than a kingfisher!
+
+<figure>
+  <img src="{{ site.baseurl }}/images/2026-12-20-loch-leven-in-the-frost/camera-shot.jpeg" alt="Pheasant">
+  <figcaption>Snapping away in the bird hide! 
+  </figcaption>
+</figure>
+
