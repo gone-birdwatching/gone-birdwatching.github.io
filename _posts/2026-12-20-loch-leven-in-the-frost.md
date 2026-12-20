@@ -2,7 +2,7 @@
 layout: post
 title: "Loch Leven in the frost"
 date: 2026-12-20
-image: /images/2026-12-20-loch-leven-in-the-frost/pheasant2.jpg
+image: /images/2026-12-20-loch-leven-in-the-frost/reed-bunting.jpg
 ---
 
 Long time, no see from the blog! In this post I share some photos and memories of a perfectly crisp clear day at RSPB Loch Leven this time last month, and some New Years birding goals.
@@ -33,4 +33,12 @@ Next year, I'm hoping to practice more photography and hopefully get some close-
   </figcaption>
 </figure>
 
-That said, the biggest win from birdwatching is noticing the beauty of the world around us.  
+On our walk back, we saw and heard some a flock of reed buntings. This sparrow-like bird was a first for me! The males are easiest to identify with their black bibs, but when seen closely, the females are also distinctive, with an array of brown streaks across their feathers.
+
+<figure>
+  <img src="{{ site.baseurl }}/images/2026-12-20-loch-leven-in-the-frost/reed-bunting.jpg" alt="Pheasant">
+  <figcaption><a href="https://www.inaturalist.org/observations/242302028">Male reed bunting.</a>  
+  [Image credits: Ivan Smorkalov, CC BY-NC via iNaturalist]</figcaption>
+</figure>
+
+Next year, I'll definitely continue making birding a part of my routine. Taking a moment to stop and listen, notice the world around, and maybe even plan a birdwatching trip!
