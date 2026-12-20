@@ -15,7 +15,9 @@ But, once you finally arrive, you reach a hotspot for red squirrels and lakes pr
   <figcaption>The frosty Scottish wetland at RSPB Loch Leven.</figcaption>
 </figure>
 
-On the birding front, we were a little unlucky, as the cold snap had pushed many birds elsewhere. Nonetheless, we saw plenty of migratory whooper swans, a few common garden birds, and a rogue pheasant Ilan spotted in the reeds! 
+It's a 21km loop around the Loch, which you can either walk or cycle along the path. Some people take the whole day and walk the whole loop, or walk down to the nature reserve about a third of the way along!
+
+On the birding front, we were a little unlucky, as the cold snap had pushed many birds elsewhere. Nonetheless, we saw plenty of migratory whooper swans. These large swans usually migrate to the UK from Iceland for a slightly warmer winter. Numbers have increased in Scotland, with a few pairs breeding here too. As the name suggests, they make deep trumpet-like calls and are among the noisiest swans in the world. As well as the swans, we saw a few common garden birds, and a rogue pheasant Ilan spotted in the reeds! 
 
 <figure>
   <img src="{{ site.baseurl }}/images/2026-12-20-loch-leven-in-the-frost/pheasant2.jpg" alt="Pheasant">
@@ -23,7 +25,7 @@ On the birding front, we were a little unlucky, as the cold snap had pushed many
   [Image credits: John L. Richards, CC BY-NC via iNaturalist]</figcaption>
 </figure>
 
-Next year, I'm hoping to get my photography up to scratch and get some more close-up bird photos! Every time I see a picture like the one above, I appreciate the patience and effort it takes. It seems getting a picture of a pheasant through the snow will hopefully be easier than a kingfisher!
+Next year, I'm hoping to practice more photography and hopefully get some close-up bird photos. Every time I see a picture like the one above, I appreciate the patience and effort it takes. At least getting a picture of a pheasant through the snow sounds easier than a kingfisher!
 
 <figure>
   <img src="{{ site.baseurl }}/images/2026-12-20-loch-leven-in-the-frost/camera-shot.jpeg" alt="Pheasant">
@@ -31,3 +33,4 @@ Next year, I'm hoping to get my photography up to scratch and get some more clos
   </figcaption>
 </figure>
 
+That said, the biggest win from birdwatching is noticing the beauty of the world around us.  
