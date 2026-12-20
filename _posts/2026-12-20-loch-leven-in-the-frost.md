@@ -33,7 +33,7 @@ Next year, I'm hoping to practice more photography and hopefully get some close-
   </figcaption>
 </figure>
 
-On our walk back, we saw and heard some a flock of reed buntings. This sparrow-like bird was a first for me! The males are easiest to identify with their black bibs, but when seen closely, the females are also distinctive, with an array of brown streaks across their feathers.
+On our walk back, we saw and heard some a flock of reed buntings. This bird looks like a sparrow but is actually closer to a finch, and was a first for me! The males are easiest to identify with their black bibs, but when seen closely, the females are also distinctive, with an array of brown streaks across their feathers. A relative of these birds is the snow bunting, their rarer Arctic cousin.
 
 {% include image-row.html 
      images="/images/2026-12-20-loch-leven-in-the-frost/reed-bunting.jpg, /images/2026-12-20-loch-leven-in-the-frost/reed-bunting2.jpg" 
